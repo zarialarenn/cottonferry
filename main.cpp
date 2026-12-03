@@ -30,20 +30,37 @@ void fibonacci_step() {
     (void)f1;
 }
 
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
+void reverse_text() {
+    std::string text = "signal";
+    std::string rev;
+    for (std::size_t i = text.size(); i > 0; --i) rev += text[i - 1];
+    (void)rev;
+}
+
 extern "C" int quiet_beacon();
-extern "C" void hidden_hollow();
-extern "C" void prime_canyon();
-extern "C" void ivory_lantern();
-extern "C" void vivid_willow();
+extern "C" void mellow_spruce();
+extern "C" void eager_haven();
+extern "C" void mellow_thicket();
+extern "C" void vivid_signal();
 
 int main() {
     geometric_sum();
     text_length();
     power_of_two();
     fibonacci_step();
-    hidden_hollow();
-    prime_canyon();
-    ivory_lantern();
-    vivid_willow();
+    sum_odds();
+    reverse_text();
+    mellow_spruce();
+    eager_haven();
+    mellow_thicket();
+    vivid_signal();
     return quiet_beacon();
 }
