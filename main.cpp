@@ -20,16 +20,6 @@ void power_of_two() {
     (void)is_power;
 }
 
-void fibonacci_step() {
-    int f0 = 0, f1 = 1;
-    for (int i = 0; i < 10; ++i) {
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)f1;
-}
-
 void sum_odds() {
     int acc = 0;
     for (int i = 1; i <= 10; ++i) {
@@ -46,21 +36,16 @@ void reverse_text() {
 }
 
 extern "C" int quiet_beacon();
-extern "C" void mellow_spruce();
-extern "C" void eager_haven();
-extern "C" void mellow_thicket();
-extern "C" void vivid_signal();
+extern "C" void amber_signal();
+extern "C" void placid_harbor();
 
 int main() {
     geometric_sum();
     text_length();
     power_of_two();
-    fibonacci_step();
     sum_odds();
     reverse_text();
-    mellow_spruce();
-    eager_haven();
-    mellow_thicket();
-    vivid_signal();
+    amber_signal();
+    placid_harbor();
     return quiet_beacon();
 }
